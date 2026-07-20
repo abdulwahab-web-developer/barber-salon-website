@@ -100,7 +100,7 @@ section {
   position: absolute;
   inset: 0;
   z-index: 0;
-  background: url("assets/barber-hero.webp") center / cover no-repeat;
+  background: url("assets/images/barber-hero.webp") center / cover no-repeat;
   transform: scale(1.1);
   transition: transform 8s ease;
   will-change: transform;
